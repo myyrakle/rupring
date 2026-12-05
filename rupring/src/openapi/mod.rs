@@ -34,5 +34,11 @@ mod tests {
         let found_route = route::find_route(Box::new(ScalarModule {}), "/docs", &Method::GET);
 
         assert!(found_route.is_some());
+        assert!(route::find_route(
+            Box::new(ScalarModule {}),
+            "/docs/scalar-api-reference.js",
+            &Method::GET,
+        )
+        .is_some());
     }
 }

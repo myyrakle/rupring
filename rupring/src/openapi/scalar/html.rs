@@ -8,10 +8,11 @@ pub const DOCS_INDEX_HTML: &str = r###"
 </head>
 <body>
 <div id="app"></div>
-<script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference"></script>
+<script src="/docs/scalar-api-reference.js"></script>
 <script>
 Scalar.createApiReference('#app', {
     url: '/openapi.json',
+    withDefaultFonts: false,
 })
 </script>
 </body>
