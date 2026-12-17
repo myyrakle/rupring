@@ -17,4 +17,6 @@ jobs:
           rustup component add clippy --toolchain 1.87.0
 
       - name: Run Clippy
+        env:
+          CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS: fallback
         run: rustup run 1.87.0 cargo clippy
